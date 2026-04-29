@@ -1,0 +1,1828 @@
+.mynav {
+    height: 100px;
+    position: fixed;
+    padding-top: 20px;
+    z-index: 100;
+}
+
+
+ul a:hover {
+    text-decoration: underline;
+
+}
+
+.bg-fixed {
+    background-image: url(../img/hero-bg.jpg);
+    margin-top: 0;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.header h1 {
+    padding-top: 15%;
+
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        72px;
+    line-height:
+        86.4px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+
+    font-weight:
+        600;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.col-6 h1 {
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        17.6px;
+    line-height:
+        26.4px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        600;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.col-6 span {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section1 .inner h2 {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section1 .inner span {
+    display: inline-block;
+    padding: 5px 0;
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        17.6px;
+    line-height:
+        26.4px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    font-weight:
+        600;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        start;
+    text-indent:
+        0px;
+
+}
+
+.section1 h3 {
+    position: relative;
+    padding-bottom: 50px;
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+
+    font-size:
+        32px;
+    line-height:
+        38.4px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+
+    font-weight:
+        500;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section1 h3::after {
+    content: '';
+    height: 3px;
+    width: 140px;
+    position: absolute;
+    top: 40px;
+    background-color: #0078FF;
+    left: 0%;
+}
+
+.section1 p {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    width: 80%;
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section2 h1 {
+    position: relative;
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        48px;
+    line-height:
+        57.6px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 8px;
+    padding:
+        0px;
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section2 p {
+    width: 90%;
+    padding-left: 10px;
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section2 h1::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    left: 46%;
+    top: 100px;
+    height: 5px;
+    background-color: #0078FF;
+}
+
+.section2 .icon-container {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border: 5px solid #007bff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    transition: all 0.3s;
+}
+
+.section2 .icon-container:hover {
+    background-color: #007bff;
+}
+
+.section2 .icon-container:hover i {
+    color: white !important;
+}
+
+.section3 {
+    background-image: url(img/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100%;
+    z-index: -1;
+}
+
+
+
+.section3 .container-fluid {
+
+    background-color: #2675D0;
+    opacity: 0.7;
+    height: 90vh;
+    width: 100%;
+
+}
+
+.section3 h3 {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        32px;
+    line-height:
+        48px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section3 p {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section3 .icon-container {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border: 5px solid #007bff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    transition: all 0.3s;
+}
+
+.section4 h1 {
+    position: relative;
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        48px;
+    line-height:
+        57.6px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 8px;
+    padding:
+        0px;
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section4 p {
+
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section4 h1::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    left: 46%;
+    top: 100px;
+    height: 5px;
+    background-color: #0078FF;
+}
+
+.section4 .container h2 {
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        19.2px;
+    line-height:
+        23.04px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 8px;
+    padding:
+        0px;
+    font-weight:
+        500;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section4 .container p {
+    color:
+        #0078FF;
+    color:
+        RGB(0, 120, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        12.8px;
+    line-height:
+        19.2px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(0, 120, 255);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section4 .container span {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        12.8px;
+    line-height:
+        19.2px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+
+
+.section4 .inner:hover img {
+    transform: scale(1.1);
+    transition: all 1s;
+}
+
+
+
+.section5 {
+    background-image: url(img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    z-index: -1;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.section5 .container-fluid {
+    background-color: #4B9CF1;
+    opacity: 0.9;
+    width: 100%;
+    min-height: 100vh;
+
+
+}
+
+.section5 .rounded-circle {
+    width: 15%;
+}
+
+
+
+.section5 h1 {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        22.4px;
+    line-height:
+        33.6px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        16px 0px;
+    padding:
+        0px;
+    font-weight:
+        600;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section5 p {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        20px;
+    line-height:
+        30px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px 208px;
+    font-weight:
+        300;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section6 h1 {
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        48px;
+    line-height:
+        57.6px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 8px;
+    padding:
+        0px;
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        center;
+    text-indent:
+        0px;
+    position: relative;
+}
+
+.section6 p {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.section6 h1::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    left: 46%;
+    top: 100px;
+    height: 5px;
+    background-color: #0078FF;
+}
+
+
+.section6.col h3 {
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        16px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section6.col p {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+
+.section6.inner2 h6 {
+    color:
+        #0273F2;
+    color:
+        RGB(2, 115, 242);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(2, 115, 242);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section6.inner2 h5 {
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #212529;
+    background-color:
+        RGBA(33, 37, 41, 0.03);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        8px 16px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section7 {
+    background-image: url(img/overlay-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+    z-index: -1;
+    margin-top: 100px;
+}
+
+.section7 .container-fluid {
+    min-height: 100vh;
+    width: 100%;
+    background-color: rgba(69, 146, 230, 0.8);
+    padding: 50px;
+}
+
+.section7 .container {
+    background-color: white;
+    min-height: 90vh;
+    padding-top: 20px;
+}
+
+.section7 h1 {
+
+    position: relative;
+    color:
+        #1E1E1E;
+    color:
+        RGB(30, 30, 30);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        32px;
+    line-height:
+        38.4px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 8px;
+    padding:
+        0px;
+    font-weight:
+        500;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(30, 30, 30);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section7 h1::after {
+    content: '';
+    width: 150px;
+    height: 3px;
+    background-color: #2675D0;
+    position: absolute;
+    left: 0;
+    top: 50px;
+
+}
+
+.section7 p {
+    color:
+        #4E4E4E;
+    color:
+        RGB(78, 78, 78);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        20px;
+    line-height:
+        30px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px 0px 16px;
+    padding:
+        0px;
+    font-weight:
+        300;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(78, 78, 78);
+    text-align:
+        start;
+    text-indent:
+        0px;
+}
+
+.section7 .icon-container1 {
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    border: 5px solid #007bff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    transition: all 1.2s;
+}
+
+.section7 .icon-container1:hover {
+    background-color: #007bff;
+}
+
+.section7 .icon-container1:hover i {
+    color: white !important;
+}
+
+.footer {
+    padding-top: 60px;
+    width: 100%;
+    background-color: #0062D3;
+    min-height: 30vh;
+
+}
+
+.footer p {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        "Noto Sans"
+        "Liberation Sans"
+        Arial sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    line-height:
+        24px;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
